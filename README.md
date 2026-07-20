@@ -19,7 +19,7 @@ This project focuses on analysing data and creating an interactive dashboard usi
 ## Sheets
 1. Raw Data - original dataset.
 2. Pivot Tables - supporting calculation and analysis.
-3. Dashboard_1 - it tells the sales done and revenue made in each specified timeline.
+3. Dashboard_1 - it shows the sales and revenue made in each specified timeline.
 4. Dashboard_2 - it tells the seller details and performance.
 
 ## Key Insights
